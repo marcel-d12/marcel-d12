@@ -2,8 +2,8 @@
 
 Physicist (M.Sc., Heidelberg University) and consultant in financial services since 2023,
 working on data and regulatory projects.
-In my spare time I build AI agents with Claude Code, mostly agents that play
-social deduction games.
+In my spare time I work with current research, build AI agents with Claude Code,
+and explore drone technology and 3D printing.
 
 ## Projects
 
