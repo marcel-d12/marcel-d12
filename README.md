@@ -12,7 +12,7 @@ and explore drone technology and 3D printing.
   ledger, proposes which few documents to request, and accuses a person only when a document
   proves it. On the final case: 16 of 20 responsible people found, no false accusation.
   ClickHouse, Gemini, Python. [Demo video (2 min)](https://youtu.be/cNMWIujyPIc).
-- **[AI plays Blood on the Clocktower](https://github.com/marcel-d12/ai-plays-botc)**: Claude agents
+- **[AI plays Blood on the Clocktower](https://marcelhorstmann.com/botc/)**: Claude agents
   play the social deduction game in its official online app, with prior written permission from
   The Pandemonium Institute. One labelled account per seat, an AI Storyteller that runs the whole
   game, and a video pipeline with one voice per player. 14 games so far, 11 played to the end.
